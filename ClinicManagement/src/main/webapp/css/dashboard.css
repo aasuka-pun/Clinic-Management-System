@@ -1,0 +1,42 @@
+@charset "UTF-8";
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f0f9ff;
+}
+
+.navbar {
+    background-color: #0077b6;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.container {
+    padding: 30px;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 200px;
+    margin: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+button {
+    background-color: #00b4d8;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+}
